@@ -11,7 +11,7 @@
 <header>
   <div>
     <h1>Privacy policy</h1>
-    <p class="muted">Dosinha · version of 30 November 2026</p>
+    <p class="muted">Dosinha · version of 2 December 2026</p>
   </div>
   <a href="privacidade.html" hreflang="pt-PT">Português</a>
 </header>
@@ -19,7 +19,9 @@
 <div class="summary">
   <strong>In short</strong>
   <ul>
-    <li>Without an account, everything stays on your phone: we receive nothing.</li>
+    <li>Without an account, your records stay on your phone: we receive nothing.</li>
+    <li>The price alert (optional) is checked by your phone, directly at the shop of the link you chose. We
+      receive none of it.</li>
     <li>With an account, we keep what you enter in the app so your family can share it. That includes health data
       (what you take and when), so we only do it with your explicit consent.</li>
     <li>The data stays in the European Union (Ireland). No ads, no usage analytics, no selling of data.</li>
@@ -33,9 +35,34 @@
 
 <h2>2. Without an account</h2>
 <p>You can use Dosinha without an account. Your items, people, times and doses then stay only in a database on
-  your phone, and the phone itself schedules the reminders. We receive none of this. Uninstalling the app deletes it.</p>
+  your phone, and the phone itself schedules the reminders. We receive none of this. Uninstalling the app deletes it. If Android backup is on, Android may include it
+  in your Google account's backup; we have no access to it.</p>
 
-<h2>3. With an account: what we process</h2>
+<h2>3. Price-drop alert</h2>
+<p>It is optional and off by default. On an item with a shop link you can tap “Check now” (one check) or turn on
+  “Alert me when the price drops” (a background check about once a day). Before the first check, the app shows you
+  which shop will be contacted. It works with or without an account, and only on the phones where it was turned
+  on.</p>
+<ul>
+  <li><strong>What the shop receives:</strong> a request for the link's page, made directly by your phone: the
+    link (including anything after “?”, except advertising parameters we recognise, such as “utm_”), the connection's IP address, a note that it is Dosinha checking the
+    price, and the preferred language. We send no cookies, names, doses or account data. Because the link is for a
+    product, it can reveal interest in that medicine or supplement. The shop is responsible for what it does with
+    the request, under its own privacy policy. Before requesting the page (and each redirect), the phone checks the
+    shop's rules for automated programs (its “robots.txt” file) and skips pages the shop doesn't allow. It reads that
+    file when it has no copy less than a day old, or again later if the shop didn't answer; that request carries the
+    IP address, a note that it is Dosinha and the language, but not the product link.</li>
+  <li><strong>What stays on the phone:</strong> for each check, the date and time, the link, the price and currency
+    (or why it wasn't found), whether the alert is on and when the last alert was. It is not shared with your
+    family or sent to us. Checks older than 60 days are deleted.</li>
+  <li><strong>Legal basis:</strong> your consent (Article 6(1)(a) and Article 9(2)(a) GDPR), which you give in the
+    app's notice when you turn the alert on or choose “Just this once” for one check. You can withdraw it at any time by turning the alert off;
+    that doesn't affect checks already made.</li>
+  <li><strong>How to stop:</strong> turn the alert off on the item or delete the item. That item's price history
+    is deleted from the phone.</li>
+</ul>
+
+<h2>4. With an account: what we process</h2>
 <div class="table-wrap">
 <table>
   <tr><th>Data</th><th>Why</th></tr>
@@ -50,7 +77,7 @@
 <p>Items, times and doses reveal information about the health of whoever takes them. They are
   <strong>health data</strong>, a special category of personal data (Article 9 GDPR).</p>
 
-<h2>4. Legal basis</h2>
+<h2>5. Legal basis</h2>
 <ul>
   <li><strong>Health data:</strong> your explicit consent (Article 9(2)(a) GDPR), given when you create the account.
     You can withdraw it at any time by deleting the account; that doesn't make earlier processing unlawful.</li>
@@ -59,12 +86,12 @@
   <li><strong>Technical logs:</strong> our legitimate interest in keeping the service secure (Article 6(1)(f)).</li>
 </ul>
 
-<h2>5. Children</h2>
+<h2>6. Children</h2>
 <p>Only people aged 16 or over can create an account. Children's data is entered by a parent or legal guardian,
   who consents on their behalf and can delete it in the app at any time. We keep only what is needed: a name (a
   first name or nickname is enough) and that child's items and doses.</p>
 
-<h2>6. Who sees the data</h2>
+<h2>7. Who sees the data</h2>
 <ul>
   <li><strong>Your family:</strong> every member of your household in Dosinha sees the whole household's items,
     people and doses. That is the point of sharing. Only people with an invite code can join.</li>
@@ -76,7 +103,7 @@
 </ul>
 <p>We don't sell data, show ads or use analytics or tracking tools.</p>
 
-<h2>7. How long</h2>
+<h2>8. How long</h2>
 <ul>
   <li>As long as you have an account. When you delete it, we delete your email, your person, your items and your
     doses. If you are the last member, we delete the whole household.</li>
@@ -85,9 +112,10 @@
   <li>When you delete an item or a person, the server keeps only an empty record (no name or notes) so the other
     phones know it was deleted.</li>
   <li>Technical logs and the provider's backups are deleted automatically after a short time.</li>
+  <li>Price history of the price-drop alert: see section 3.</li>
 </ul>
 
-<h2>8. Your rights</h2>
+<h2>9. Your rights</h2>
 <p>You can ask for access to your data, a copy in a machine-readable format, correction or erasure, and you can
   object to or restrict processing. Most of this is done in the app itself (edit, delete items, leave the
   household, delete the account). For the rest, write to
@@ -96,11 +124,11 @@
   <a href="https://www.cnpd.pt">Comissão Nacional de Proteção de Dados (CNPD)</a>, or the one where you live.</p>
 <p>How to delete your account, with or without the app: <a href="delete-account.html">Delete your account</a>.</p>
 
-<h2>9. Security</h2>
+<h2>10. Security</h2>
 <p>Connections are encrypted (HTTPS). On the server, row-level access rules make sure each account only reads and
   writes its own household's data. The password is stored hashed by the accounts provider.</p>
 
-<h2>10. Changes</h2>
+<h2>11. Changes</h2>
 <p>If this policy changes in an important way, we tell you in the app before the change applies. The date at the
   top shows the version in force.</p>
 
