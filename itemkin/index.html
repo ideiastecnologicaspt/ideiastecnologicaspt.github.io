@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itemkin: inventory icons that match your game</title>
+<meta name="description" content="Upload 1 to 3 of your own icons and a list of items. Itemkin draws the whole set in your style: transparent PNGs, an atlas and Godot 4 resources. 9 € per set.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="favicon.svg" alt="" width="28" height="28">Itemkin</a>
+  <nav><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="badge">Launching soon</p>
+    <h1>Inventory icons that match your game.</h1>
+    <p class="lead">Upload 1 to 3 of your own icons and a list of items. Itemkin draws the whole set in your style and
+      hands you transparent PNGs, an atlas and Godot&nbsp;4 resources, ready to drop in.</p>
+    <p class="cta"><a class="btn" href="mailto:ideiastecnologicaspt@gmail.com?subject=Itemkin%20early%20access">Get early access</a>
+      <span class="muted">9 € per set of up to 24 items · no subscription</span></p>
+  </section>
+
+  <section class="samples" aria-labelledby="samples-h">
+    <h2 id="samples-h">Example sets</h2>
+    <p class="muted">Made by Itemkin's AI engine. One row per style; transparent backgrounds shown on a checkerboard.</p>
+    <div class="rows">
+      <figure><div class="grid"><img src="samples/handpainted-0.png" alt="Hand-painted red potion"><img src="samples/handpainted-1.png" alt="Hand-painted sword"><img src="samples/handpainted-2.png" alt="Hand-painted coin pouch"><img src="samples/handpainted-3.png" alt="Hand-painted spell book"></div><figcaption>Hand-painted</figcaption></figure>
+      <figure><div class="grid"><img src="samples/cartoon-0.png" alt="Cartoon red potion"><img src="samples/cartoon-1.png" alt="Cartoon sword"><img src="samples/cartoon-2.png" alt="Cartoon coin pouch"><img src="samples/cartoon-3.png" alt="Cartoon spell book"></div><figcaption>Cartoon</figcaption></figure>
+      <figure><div class="grid px"><img src="samples/pixel-0.png" alt="Pixel-art red potion"><img src="samples/pixel-1.png" alt="Pixel-art sword"><img src="samples/pixel-2.png" alt="Pixel-art coin pouch"><img src="samples/pixel-3.png" alt="Pixel-art spell book"></div><figcaption>Pixel art</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Show your style</h3><p>Upload 1 to 3 icons from your game. Your own art, or art you have permission to use.</p></li>
+      <li><h3>List your items</h3><p>Type or paste up to 24 items, or upload a CSV with ids and names.</p></li>
+      <li><h3>Download the set</h3><p>Check the grid, redraw any item by its id, then download one zip.</p></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What's in the zip</h2>
+    <ul class="ticks">
+      <li>Up to 24 transparent PNG icons, trimmed and centred, pixel art kept crisp</li>
+      <li>One atlas PNG with gutters, plus <code>atlas.json</code> with every item's id and position</li>
+      <li>One Godot&nbsp;4 <code>AtlasTexture</code> (<code>.tres</code>) per item, named by its id</li>
+      <li>A README covering the import settings and how to disclose AI content on Steam or itch.io</li>
+    </ul>
+  </section>
+
+  <section id="pricing" class="price">
+    <h2>Pricing</h2>
+    <div class="card">
+      <p class="amount">9 €<span> per set</span></p>
+      <ul class="ticks">
+        <li>Up to 24 items in your style</li>
+        <li>One-time payment, no subscription</li>
+        <li>Use the icons in commercial games, no attribution needed</li>
+        <li>Generation failed: automatic refund. Style doesn't match: one redraw or a refund, your choice</li>
+      </ul>
+      <a class="btn" href="mailto:ideiastecnologicaspt@gmail.com?subject=Itemkin%20early%20access">Get early access</a>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>FAQ</h2>
+    <details><summary>Is this AI?</summary><p>Yes. The icons are drawn by AI image models from your references.
+      Every PNG is tagged as AI-generated in its metadata and <code>atlas.json</code> says so too. Stores like Steam
+      and itch.io ask you to disclose AI content; the README tells you how.</p></details>
+    <details><summary>Who owns the icons?</summary><p>You can copy, change and ship them in your games, including
+      commercial ones, without crediting us. AI output may not be protected by copyright in some countries and others
+      could get similar results, so it isn't exclusive. Details in the <a href="terms.html">terms</a>.</p></details>
+    <details><summary>Do you train on my uploads?</summary><p>No. Your references and sets are used only to make
+      and deliver your set, never to train models and never shown to other users. See the
+      <a href="privacy.html">privacy notice</a>.</p></details>
+    <details><summary>Does it only work with Godot?</summary><p>No. The PNGs and the atlas work in any engine. The
+      <code>.tres</code> files are an extra for Godot&nbsp;4.</p></details>
+    <details><summary>What can't I upload?</summary><p>Other people's art, logos or characters without permission,
+      photos of people, or anything illegal.</p></details>
+  </section>
+</main>
+
+<footer>
+  <p>Itemkin is a service of Miguel Nunez, Faro, Portugal ·
+    <a href="mailto:ideiastecnologicaspt@gmail.com">ideiastecnologicaspt@gmail.com</a></p>
+  <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · © 2026 Itemkin</p>
+</footer>
+</body>
+</html>
