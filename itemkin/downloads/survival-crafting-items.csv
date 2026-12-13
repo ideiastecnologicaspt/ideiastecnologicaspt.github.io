@@ -1,0 +1,25 @@
+id,name,subject
+wood_log,Wood Log,wooden log
+plank,Plank,wooden plank
+stone,Stone,grey stone
+flint,Flint,piece of flint
+iron_ore,Iron Ore,chunk of iron ore
+iron_ingot,Iron Ingot,iron ingot
+coal,Coal,lump of coal
+fiber,Plant Fiber,bundle of plant fiber
+rope,Rope,coil of rope
+leather,Leather,piece of tanned leather
+cloth,Cloth,folded cloth
+stone_axe,Stone Axe,stone axe with a wooden handle
+stone_pickaxe,Stone Pickaxe,stone pickaxe
+iron_hammer,Iron Hammer,iron hammer
+fishing_rod,Fishing Rod,wooden fishing rod
+campfire,Campfire,small campfire
+raw_fish,Raw Fish,raw fish
+cooked_meat,Cooked Meat,cooked meat on the bone
+berries,Berries,handful of red berries
+mushroom,Mushroom,brown mushroom
+water_flask,Water Flask,leather water flask
+bandage,Bandage,rolled cloth bandage
+seeds,Seeds,small pouch of seeds
+backpack,Backpack,brown leather backpack

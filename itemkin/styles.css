@@ -73,3 +73,30 @@ footer p { margin: 4px 0; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; display: block; overflow-x: auto; }
 th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
 @media (max-width: 560px) { body { font-size: 16px; } .top nav { gap: 14px; } section { padding-top: 36px; } }
+/* full set, tools */
+.grid.sheet { display: block; padding: 16px; }
+.sheet img { width: 100%; height: auto; display: block; aspect-ratio: 3 / 2; }
+.links { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.links a.card { display: block; text-decoration: none; color: var(--text); max-width: none; }
+.links a.card:hover { border-color: var(--accent); }
+.links h3 { color: var(--accent); }
+.links p { margin: 0; color: var(--muted); }
+button.btn { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+button.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn.ghost { background: transparent; color: var(--text); border: 1px solid var(--line); }
+.drop { display: block; border: 2px dashed var(--line); border-radius: 14px; padding: 36px 20px; text-align: center; cursor: pointer; background: var(--panel); }
+.drop.over, .drop:hover { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.opts { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 16px 0 0; align-items: center; }
+.opts select, .opts input:not([type=checkbox]) { margin-left: 8px; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font: inherit; }
+.atlas-view { display: block; padding: 12px; }
+.atlas-view canvas { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.atlas-view canvas.px { image-rendering: pixelated; }
+.ids { columns: 3 180px; padding: 0; list-style: none; font-size: 14px; }
+.ids li.bad code { background: #5a1d1d; }
+.note-card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-top: 48px; }
+pre { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; overflow-x: auto; font-size: 14px; line-height: 1.5; }
+pre code { background: none; padding: 0; }
+.facts { font-weight: 600; margin: 0; }
+.small { font-size: 14px; margin-top: 10px; }

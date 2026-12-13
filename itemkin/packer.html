@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Godot 4 atlas packer: PNG icons to atlas + AtlasTexture .tres | Itemkin</title>
+<meta name="description" content="Drop your PNG icons, get one atlas.png, an atlas.json and a Godot 4 AtlasTexture (.tres) per icon, named by id. Free, no sign-up, runs in your browser: nothing is uploaded.">
+<link rel="canonical" href="https://ideiastecnologicaspt.github.io/itemkin/packer.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Godot 4 atlas packer (PNG to AtlasTexture .tres)">
+<meta property="og:description" content="PNG icons in, atlas.png + atlas.json + one .tres per icon out. Runs in your browser.">
+<meta property="og:url" content="https://ideiastecnologicaspt.github.io/itemkin/packer.html">
+<meta property="og:image" content="https://ideiastecnologicaspt.github.io/itemkin/samples/og-itemkin.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="favicon.svg" alt="" width="28" height="28">Itemkin</a>
+  <nav><a href="./">Icon sets</a><a href="godot-inventory-icons-from-csv.html">CSV guide</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="badge">Free tool · no AI · nothing uploaded</p>
+    <h1>PNG icons to a Godot&nbsp;4 atlas.</h1>
+    <p class="lead">Drop your icon PNGs. You get one <code>atlas.png</code>, an <code>atlas.json</code> with every
+      icon's region, and one <code>AtlasTexture</code> (<code>.tres</code>) per icon, named after its file. It all
+      runs in your browser.</p>
+  </section>
+
+  <section class="tool" aria-label="Atlas packer">
+    <label id="drop" class="drop">
+      <input id="files" type="file" accept="image/png" multiple>
+      <strong>Drop PNG files here</strong> <span class="muted">or click to choose them</span>
+    </label>
+    <div class="opts">
+      <label>Cell size
+        <select id="cell"><option>32</option><option selected>64</option><option>128</option><option>256</option></select>
+      </label>
+      <label><input id="pixel" type="checkbox"> Pixel art (no smoothing)</label>
+      <label>Godot folder <input id="dir" value="res://inventory/" spellcheck="false"></label>
+    </div>
+    <p id="msg" class="muted" aria-live="polite"></p>
+    <div id="out" hidden>
+      <div class="grid atlas-view"><canvas id="atlas"></canvas></div>
+      <p class="cta"><button id="download" class="btn" type="button">Download atlas.zip</button>
+        <button id="clear" class="btn ghost" type="button">Clear</button></p>
+      <ul id="list" class="ids"></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <ul class="ticks">
+      <li>Icons fitted into square cells in file-name order, with a 2 px transparent gap so neighbours don't bleed</li>
+      <li>Ids from file names: <code>Red Potion.png</code> becomes <code>red_potion</code> (a valid Godot file name)</li>
+      <li>One <code>.tres</code> per icon with <code>filter_clip</code> on: <code>preload("res://inventory/red_potion.tres")</code></li>
+      <li>Re-pack after adding icons: each icon keeps its id, so scenes and scripts don't need relinking</li>
+    </ul>
+    <p>Building an item database from a spreadsheet? See
+      <a href="godot-inventory-icons-from-csv.html">Godot inventory icons from a CSV</a>.</p>
+  </section>
+
+  <section class="note-card">
+    <h2>Missing some icons?</h2>
+    <p class="muted">Itemkin is a paid service that draws the rest of your inventory with AI, matched to 1 to 3 of
+      your own icons: 24 items for 9 €, delivered in this same atlas format. The packer above uses no AI.</p>
+    <a class="btn" href="./">See Itemkin</a>
+  </section>
+</main>
+
+<footer>
+  <p>Itemkin is a service of Miguel Nunez, Faro, Portugal ·
+    <a href="mailto:ideiastecnologicaspt@gmail.com">ideiastecnologicaspt@gmail.com</a></p>
+  <p><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · © 2026 Itemkin</p>
+</footer>
+<script src="packer.js"></script>
+</body>
+</html>
